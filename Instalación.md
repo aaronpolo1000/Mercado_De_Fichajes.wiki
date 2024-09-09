@@ -1,4 +1,4 @@
-Instalación de Apache para el Frontend
+### Instalación de Apache para el Frontend
 
 Descarga e instala Apache HTTP Server desde [apache.org](https://httpd.apache.org/).
 Configura Apache para servir los archivos estáticos de HTML, CSS y JavaScript. Esto se hace creando un directorio en /var/www/html/ (Linux) o en la carpeta htdocs (Windows) donde colocas los archivos del frontend.
@@ -7,7 +7,8 @@ Inicia el servidor Apache con el comando:
 `sudo systemctl start apache2`
 
 Apache gestionará las peticiones GET y POST desde el frontend hacia el backend.
-Instalación de Java y Maven para Spring Boot (Backend)
+
+### Instalación de Java y Maven para Spring Boot (Backend)
 
 Instala Java 11 o superior. Puedes verificar tu instalación ejecutando:
 
@@ -22,7 +23,8 @@ En tu proyecto Spring Boot, navega al directorio raíz y ejecuta:
 `mvn clean install`
 
 Esto descargará las dependencias y creará un archivo .jar ejecutable.
-Instalación de MySQL para la Base de Datos
+
+### Instalación de MySQL para la Base de Datos
 
 Descarga e instala MySQL desde [mysql.com](https://www.mysql.com/).
 Una vez instalado, inicia el servidor MySQL:
@@ -34,7 +36,8 @@ Crea una base de datos para el proyecto con:
 `CREATE DATABASE mercado_fichajes;`
 
 Configura tu archivo application.properties de Spring Boot para que apunte a tu base de datos MySQL con las credenciales adecuadas.
-Conexión entre Apache y Spring Boot
+
+### Conexión entre Apache y Spring Boot
 
 Configura Apache para redirigir las solicitudes hacia tu aplicación Spring Boot en el backend utilizando módulos como mod_proxy.
 Activa el módulo proxy en Apache:
@@ -47,7 +50,7 @@ Luego, en el archivo de configuración de Apache (/etc/apache2/sites-available/0
 `ProxyPass /api http://localhost:8080/`
 `ProxyPassReverse /api http://localhost:8080/`
 
-Pruebas y Ejecución
+### Pruebas y Ejecución
 
 Inicia Apache y tu aplicación Spring Boot:
 
