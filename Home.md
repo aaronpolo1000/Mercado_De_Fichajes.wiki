@@ -3,7 +3,7 @@
 
 
 
-### ## Descripción Extendida del Proyecto: Mercado de Fichajes
+### Descripción Extendida del Proyecto: Mercado de Fichajes
 El Mercado de Fichajes es una plataforma web diseñada para gestionar de manera eficiente las transferencias de jugadores en el contexto de un club deportivo. La aplicación permite a los administradores de clubes, analistas de datos y agentes deportivos controlar el flujo de fichajes, analizar el rendimiento de jugadores, y optimizar las decisiones relacionadas con el valor de mercado y las estrategias de contratación.
 
 ### Objetivos del Proyecto
