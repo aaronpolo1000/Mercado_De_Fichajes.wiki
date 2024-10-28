@@ -2,6 +2,7 @@
 ![logo (1)](https://github.com/user-attachments/assets/b58cf02c-f2aa-4194-a3a6-ff9de8a86cc0)
 
 
+Link del trello: https://trello.com/invite/b/671efcf0a1cf1ae56de6e700/ATTI3c0b341b6022e0a63d0c5b04eb8f1b0170CC8985/mercado
 
 ### Descripción Extendida del Proyecto: Mercado de Fichajes
 El Mercado de Fichajes es una plataforma web diseñada para gestionar de manera eficiente las transferencias de jugadores en el contexto de un club deportivo. La aplicación permite a los administradores de clubes, analistas de datos y agentes deportivos controlar el flujo de fichajes, analizar el rendimiento de jugadores, y optimizar las decisiones relacionadas con el valor de mercado y las estrategias de contratación.
