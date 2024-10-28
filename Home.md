@@ -39,3 +39,6 @@ Panel de Control: Un dashboard intuitivo que proporciona a los administradores a
 
 Reportes Financieros: Generación de informes financieros detallados que ayudan a los clubes a gestionar su presupuesto en función de las transacciones de fichajes.
 Consultas Personalizadas: Los usuarios pueden realizar consultas específicas sobre jugadores y clubes utilizando lenguaje estructurado o filtros predeterminados.
+
+## Codigo
+En el backend se hizo las consultas para traer a jugadores, insertar nuevos, comprar y vender.
